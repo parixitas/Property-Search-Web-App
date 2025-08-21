@@ -23,7 +23,7 @@ A full-stack property search application built with React frontend, .NET Web API
 - **Vite** - Fast build tool and dev server
 
 ### Backend
-- **.NET 8 Web API** - RESTful API framework
+- **.NET 6 Web API** - RESTful API framework
 - **Entity Framework Core** - ORM for database operations
 - **Fluent Validation** - Server-side validation
 - **AutoMapper** - Object mapping
@@ -37,7 +37,7 @@ A full-stack property search application built with React frontend, .NET Web API
 ### Frontend Setup
 ```bash
 # Navigate to frontend directory
-cd property-search-fe
+cd Frontend
 
 # Install dependencies
 npm install
@@ -52,7 +52,7 @@ npm run dev
 ### Backend Setup
 ```bash
 # Navigate to backend directory
-cd property-search-api
+cd Backend
 
 # Restore NuGet packages
 dotnet restore
@@ -85,7 +85,7 @@ VITE_API_URL= # Your backend url
 // appsettings.json
 {
   "ConnectionStrings": {
-    "DefaultConnection": "Server=localhost;Database=PropertySearch;Trusted_Connection=true;"
+    "sqlcon": "Server=localhost;Database=PropertySearch;Trusted_Connection=true;"
   },
   "Cors": {
     "AllowedOrigins": ["http://localhost:5173", "http://localhost:3000"]
